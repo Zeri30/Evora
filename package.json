@@ -1,0 +1,25 @@
+{
+  "name": "evora",
+  "version": "1.0.0",
+  "description": "Team\r - Name: Czerina Piedad | GitHub: Zeri30 | Role: Product Owner\r (does not code)\r - Name: NielJohn Tipay | GitHub: NielJohnn | Role: QA / Scrum Master\r - Name: Christian Lance Dela Cruz | GitHub:  | Role: QA / Scrum Master\r - Name: Felicisimo Esmeralda | GitHub: Felix ESM | Role: Frontend\r Developer\r - Name: Rex Biazon | GitHub: Rex Biazon | Role: Backend\r Developer",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zeri30/Evora.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Zeri30/Evora/issues"
+  },
+  "homepage": "https://github.com/Zeri30/Evora#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
